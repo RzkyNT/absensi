@@ -1,0 +1,58 @@
+# Database credentials
+config/database.local.php
+
+# Temporary files
+assets/images/temp/
+vendor/phpqrcode/temp/
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/
+vendor/phpqrcode/cache/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Upload files
+uploads/
+files/
+
+# Session files
+sessions/
+
+# Compiled files
+*.compiled
+*.min.js
+*.min.css
+
+# Node modules (if any)
+node_modules/
+
+# Composer (if any)
+vendor/composer/
+
+# PHP errors
+php_errors.log
+
+# Local configuration
+config.local.php
